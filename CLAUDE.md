@@ -6,8 +6,8 @@ family only, behind a passphrase, never a public or shareable link. The project 
 for CI/CD and release engineering, so pipeline correctness counts as much as features, but never at
 the cost of the letters being harder to read, search or trust.
 
-Follows the workflow standard in the user CLAUDE.md: squash merges, `/ship` to land a PR,
-`/release` to cut one, bugs fixed when found. Deviations are listed at the end. This file holds
+Follows the workflow standard in the user CLAUDE.md: squash merges, `/release` to cut a release,
+ bugs fixed when found. Deviations are listed at the end. This file holds
 rules; the design, the parsing findings, the roadmap and the reasons behind each rule live in the
 wiki (see "Documentation").
 
